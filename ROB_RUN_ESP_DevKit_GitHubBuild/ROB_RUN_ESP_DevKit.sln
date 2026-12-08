@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "ROB_RUN_ESP_DevKit", "ROB_RUN_ESP_DevKit.vcxproj", "{4C1D90E0-33E7-4C6B-9B72-3E8C56C8E1A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C1D90E0-33E7-4C6B-9B72-3E8C56C8E1A1}.Debug|x64.ActiveCfg = Debug|x64
+		{4C1D90E0-33E7-4C6B-9B72-3E8C56C8E1A1}.Debug|x64.Build.0 = Debug|x64
+		{4C1D90E0-33E7-4C6B-9B72-3E8C56C8E1A1}.Release|x64.ActiveCfg = Release|x64
+		{4C1D90E0-33E7-4C6B-9B72-3E8C56C8E1A1}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
